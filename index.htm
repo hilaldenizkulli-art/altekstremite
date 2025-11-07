@@ -1,0 +1,1535 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=Windows-1254">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Aptos;}
+@font-face
+	{font-family:"Segoe UI Emoji";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+@font-face
+	{font-family:"Segoe UI Symbol";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoChpDefault
+	{font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:70.85pt 70.85pt 70.85pt 70.85pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=TR style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>)&quot;,</p>
+
+<p class=MsoNormal>                group: &quot;quadriceps&quot;,</p>
+
+<p class=MsoNormal>                color: 0x22b8cf,</p>
+
+<p class=MsoNormal>                hotspot: [-0.25, 0.7, -0.5],</p>
+
+<p class=MsoNormal>                meshFactory: (THREE) =&gt; {</p>
+
+<p class=MsoNormal>                    const geo = new
+THREE.CylinderGeometry(0.13, 0.11, 0.9, 8);</p>
+
+<p class=MsoNormal>                    const mat = new
+THREE.MeshPhongMaterial({ color: 0x22b8cf, transparent: true, opacity: 0.7 });</p>
+
+<p class=MsoNormal>                    const mesh = new THREE.Mesh(geo, mat);</p>
+
+<p class=MsoNormal>                    mesh.position.set(-0.25, 0.7, -0.5);</p>
+
+<p class=MsoNormal>                    return mesh;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: &quot;vastus_lateralis&quot;,</p>
+
+<p class=MsoNormal>                nameTR: &quot;Vastus Lateralis (Dış Geniş
+Kas)&quot;,</p>
+
+<p class=MsoNormal>                nameLAT: &quot;Vastus Lateralis&quot;,</p>
+
+<p class=MsoNormal>                function: &quot;Diz ekstansiyonu;
+quadriceps'in en büyük komponenti&quot;,</p>
+
+<p class=MsoNormal>                group: &quot;quadriceps&quot;,</p>
+
+<p class=MsoNormal>                color: 0x20c997,</p>
+
+<p class=MsoNormal>                hotspot: [-0.55, 0.8, -0.5],</p>
+
+<p class=MsoNormal>                meshFactory: (THREE) =&gt; {</p>
+
+<p class=MsoNormal>                    const geo = new
+THREE.CylinderGeometry(0.16, 0.14, 1.0, 8);</p>
+
+<p class=MsoNormal>                    const mat = new
+THREE.MeshPhongMaterial({ color: 0x20c997, transparent: true, opacity: 0.7 });</p>
+
+<p class=MsoNormal>                    const mesh = new THREE.Mesh(geo, mat);</p>
+
+<p class=MsoNormal>                    mesh.position.set(-0.55, 0.8, -0.5);</p>
+
+<p class=MsoNormal>                    return mesh;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: &quot;biceps_femoris&quot;,</p>
+
+<p class=MsoNormal>                nameTR: &quot;Biceps Femoris (Çift Başlı
+Uyluk Kası)&quot;,</p>
+
+<p class=MsoNormal>                nameLAT: &quot;Biceps Femoris (Caput
+Longum)&quot;,</p>
+
+<p class=MsoNormal>                function: &quot;Kalça ekstansiyonu, diz
+fleksiyonu ve dış rotasyon&quot;,</p>
+
+<p class=MsoNormal>                group: &quot;hamstring&quot;,</p>
+
+<p class=MsoNormal>                color: 0x51cf66,</p>
+
+<p class=MsoNormal>                hotspot: [-0.6, 0.9, 0.3],</p>
+
+<p class=MsoNormal>                meshFactory: (THREE) =&gt; {</p>
+
+<p class=MsoNormal>                    const geo = new
+THREE.CylinderGeometry(0.12, 0.1, 1.1, 8);</p>
+
+<p class=MsoNormal>                    const mat = new
+THREE.MeshPhongMaterial({ color: 0x51cf66, transparent: true, opacity: 0.7 });</p>
+
+<p class=MsoNormal>                    const mesh = new THREE.Mesh(geo, mat);</p>
+
+<p class=MsoNormal>                    mesh.position.set(-0.6, 0.9, 0.3);</p>
+
+<p class=MsoNormal>                    return mesh;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: &quot;semitendinosus&quot;,</p>
+
+<p class=MsoNormal>                nameTR: &quot;Semitendinosus (Yarı Kirişli
+Kas)&quot;,</p>
+
+<p class=MsoNormal>                nameLAT: &quot;Semitendinosus&quot;,</p>
+
+<p class=MsoNormal>                function: &quot;Kalça ekstansiyonu, diz
+fleksiyonu ve iç rotasyon&quot;,</p>
+
+<p class=MsoNormal>                group: &quot;hamstring&quot;,</p>
+
+<p class=MsoNormal>                color: 0x94d82d,</p>
+
+<p class=MsoNormal>                hotspot: [-0.4, 0.9, 0.25],</p>
+
+<p class=MsoNormal>                meshFactory: (THREE) =&gt; {</p>
+
+<p class=MsoNormal>                    const geo = new
+THREE.CylinderGeometry(0.1, 0.08, 1.1, 8);</p>
+
+<p class=MsoNormal>                    const mat = new
+THREE.MeshPhongMaterial({ color: 0x94d82d, transparent: true, opacity: 0.7 });</p>
+
+<p class=MsoNormal>                    const mesh = new THREE.Mesh(geo, mat);</p>
+
+<p class=MsoNormal>                    mesh.position.set(-0.4, 0.9, 0.25);</p>
+
+<p class=MsoNormal>                    return mesh;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: &quot;semimembranosus&quot;,</p>
+
+<p class=MsoNormal>                nameTR: &quot;Semimembranosus (Yarı Zarlı
+Kas)&quot;,</p>
+
+<p class=MsoNormal>                nameLAT: &quot;Semimembranosus&quot;,</p>
+
+<p class=MsoNormal>                function: &quot;Kalça ekstansiyonu, diz
+fleksiyonu ve iç rotasyon&quot;,</p>
+
+<p class=MsoNormal>                group: &quot;hamstring&quot;,</p>
+
+<p class=MsoNormal>                color: 0xffd43b,</p>
+
+<p class=MsoNormal>                hotspot: [-0.35, 0.85, 0.2],</p>
+
+<p class=MsoNormal>                meshFactory: (THREE) =&gt; {</p>
+
+<p class=MsoNormal>                    const geo = new
+THREE.CylinderGeometry(0.13, 0.1, 1.0, 8);</p>
+
+<p class=MsoNormal>                    const mat = new
+THREE.MeshPhongMaterial({ color: 0xffd43b, transparent: true, opacity: 0.7 });</p>
+
+<p class=MsoNormal>                    const mesh = new THREE.Mesh(geo, mat);</p>
+
+<p class=MsoNormal>                    mesh.position.set(-0.35, 0.85, 0.2);</p>
+
+<p class=MsoNormal>                    return mesh;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: &quot;tibialis_anterior&quot;,</p>
+
+<p class=MsoNormal>                nameTR: &quot;Tibialis Anterior (Ön Kaval
+Kası)&quot;,</p>
+
+<p class=MsoNormal>                nameLAT: &quot;Tibialis Anterior&quot;,</p>
+
+<p class=MsoNormal>                function: &quot;Ayak bileği dorsifleksiyonu
+ve inversiyon; ayak düşmesini önler&quot;,</p>
+
+<p class=MsoNormal>                group: &quot;ön alt bacak&quot;,</p>
+
+<p class=MsoNormal>                color: 0xffa94d,</p>
+
+<p class=MsoNormal>                hotspot: [-0.4, 0.2, -0.45],</p>
+
+<p class=MsoNormal>                meshFactory: (THREE) =&gt; {</p>
+
+<p class=MsoNormal>                    const geo = new
+THREE.CylinderGeometry(0.08, 0.06, 0.7, 8);</p>
+
+<p class=MsoNormal>                    const mat = new
+THREE.MeshPhongMaterial({ color: 0xffa94d, transparent: true, opacity: 0.7 });</p>
+
+<p class=MsoNormal>                    const mesh = new THREE.Mesh(geo, mat);</p>
+
+<p class=MsoNormal>                    mesh.position.set(-0.4, 0.2, -0.45);</p>
+
+<p class=MsoNormal>                    return mesh;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: &quot;peroneus_longus&quot;,</p>
+
+<p class=MsoNormal>                nameTR: &quot;Peroneus Longus (Uzun Fibula
+Kası)&quot;,</p>
+
+<p class=MsoNormal>                nameLAT: &quot;Fibularis Longus&quot;,</p>
+
+<p class=MsoNormal>                function: &quot;Eversiyon ve plantar
+fleksiyona yardımcı; ayak arkını destekler&quot;,</p>
+
+<p class=MsoNormal>                group: &quot;lateral alt bacak&quot;,</p>
+
+<p class=MsoNormal>                color: 0xff8787,</p>
+
+<p class=MsoNormal>                hotspot: [-0.55, 0.25, -0.3],</p>
+
+<p class=MsoNormal>                meshFactory: (THREE) =&gt; {</p>
+
+<p class=MsoNormal>                    const geo = new
+THREE.CylinderGeometry(0.07, 0.06, 0.65, 8);</p>
+
+<p class=MsoNormal>                    const mat = new
+THREE.MeshPhongMaterial({ color: 0xff8787, transparent: true, opacity: 0.7 });</p>
+
+<p class=MsoNormal>                    const mesh = new THREE.Mesh(geo, mat);</p>
+
+<p class=MsoNormal>                    mesh.position.set(-0.55, 0.25, -0.3);</p>
+
+<p class=MsoNormal>                    return mesh;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: &quot;gastrocnemius_med&quot;,</p>
+
+<p class=MsoNormal>                nameTR: &quot;Gastrocnemius Medial (İkiz Kas
+İç Baş)&quot;,</p>
+
+<p class=MsoNormal>                nameLAT: &quot;Gastrocnemius (Caput
+Mediale)&quot;,</p>
+
+<p class=MsoNormal>                function: &quot;Ayak bileği plantar
+fleksiyonu ve diz fleksiyonuna yardımcı&quot;,</p>
+
+<p class=MsoNormal>                group: &quot;arka alt bacak&quot;,</p>
+
+<p class=MsoNormal>                color: 0xffc9c9,</p>
+
+<p class=MsoNormal>                hotspot: [-0.35, 0.25, 0.15],</p>
+
+<p class=MsoNormal>                meshFactory: (THREE) =&gt; {</p>
+
+<p class=MsoNormal>                    const geo = new
+THREE.SphereGeometry(0.12, 8, 8);</p>
+
+<p class=MsoNormal>                    geo.scale(1, 1.5, 0.8);</p>
+
+<p class=MsoNormal>                    const mat = new
+THREE.MeshPhongMaterial({ color: 0xffc9c9, transparent: true, opacity: 0.7 });</p>
+
+<p class=MsoNormal>                    const mesh = new THREE.Mesh(geo, mat);</p>
+
+<p class=MsoNormal>                    mesh.position.set(-0.35, 0.3, 0.15);</p>
+
+<p class=MsoNormal>                    return mesh;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: &quot;gastrocnemius_lat&quot;,</p>
+
+<p class=MsoNormal>                nameTR: &quot;Gastrocnemius Lateral (İkiz
+Kas Dış Baş)&quot;,</p>
+
+<p class=MsoNormal>                nameLAT: &quot;Gastrocnemius (Caput
+Laterale)&quot;,</p>
+
+<p class=MsoNormal>                function: &quot;Ayak bileği plantar
+fleksiyonu; yürüme ve koşuda güç üretimi&quot;,</p>
+
+<p class=MsoNormal>                group: &quot;arka alt bacak&quot;,</p>
+
+<p class=MsoNormal>                color: 0xffa8a8,</p>
+
+<p class=MsoNormal>                hotspot: [-0.5, 0.3, 0.15],</p>
+
+<p class=MsoNormal>                meshFactory: (THREE) =&gt; {</p>
+
+<p class=MsoNormal>                    const geo = new
+THREE.SphereGeometry(0.11, 8, 8);</p>
+
+<p class=MsoNormal>                    geo.scale(1, 1.4, 0.8);</p>
+
+<p class=MsoNormal>                    const mat = new
+THREE.MeshPhongMaterial({ color: 0xffa8a8, transparent: true, opacity: 0.7 });</p>
+
+<p class=MsoNormal>                    const mesh = new THREE.Mesh(geo, mat);</p>
+
+<p class=MsoNormal>                    mesh.position.set(-0.5, 0.3, 0.15);</p>
+
+<p class=MsoNormal>                    return mesh;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: &quot;soleus&quot;,</p>
+
+<p class=MsoNormal>                nameTR: &quot;Soleus (Kambal Kası)&quot;,</p>
+
+<p class=MsoNormal>                nameLAT: &quot;Soleus&quot;,</p>
+
+<p class=MsoNormal>                function: &quot;Ayak bileği plantar
+fleksiyonu ve postüral stabilite; durma kasıdır&quot;,</p>
+
+<p class=MsoNormal>                group: &quot;arka alt bacak&quot;,</p>
+
+<p class=MsoNormal>                color: 0xff6b9d,</p>
+
+<p class=MsoNormal>                hotspot: [-0.42, 0.15, 0.2],</p>
+
+<p class=MsoNormal>                meshFactory: (THREE) =&gt; {</p>
+
+<p class=MsoNormal>                    const geo = new
+THREE.CylinderGeometry(0.13, 0.09, 0.5, 8);</p>
+
+<p class=MsoNormal>                    const mat = new
+THREE.MeshPhongMaterial({ color: 0xff6b9d, transparent: true, opacity: 0.7 });</p>
+
+<p class=MsoNormal>                    const mesh = new THREE.Mesh(geo, mat);</p>
+
+<p class=MsoNormal>                    mesh.position.set(-0.42, 0.15, 0.2);</p>
+
+<p class=MsoNormal>                    return mesh;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        ];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== OYUN DURUMU =====</p>
+
+<p class=MsoNormal>        const gameState = {</p>
+
+<p class=MsoNormal>            mode: 'study',</p>
+
+<p class=MsoNormal>            score: 0,</p>
+
+<p class=MsoNormal>            streak: 0,</p>
+
+<p class=MsoNormal>            time: 60,</p>
+
+<p class=MsoNormal>            currentTask: null,</p>
+
+<p class=MsoNormal>            tasksCompleted: 0,</p>
+
+<p class=MsoNormal>            correctAnswers: 0,</p>
+
+<p class=MsoNormal>            totalTasks: 5,</p>
+
+<p class=MsoNormal>            timerInterval: null,</p>
+
+<p class=MsoNormal>            showLabels: false,</p>
+
+<p class=MsoNormal>            colorblindMode: false,</p>
+
+<p class=MsoNormal>            hdriEnabled: true</p>
+
+<p class=MsoNormal>        };</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== 3D SAHNE DEĞİŞKENLERİ =====</p>
+
+<p class=MsoNormal>        let scene, camera, renderer, controls, raycaster,
+mouse;</p>
+
+<p class=MsoNormal>        let muscleMeshes = [];</p>
+
+<p class=MsoNormal>        let labels = [];</p>
+
+<p class=MsoNormal>        let hoveredMesh = null;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== SAHNE KURULUMU =====</p>
+
+<p class=MsoNormal>        function initScene() {</p>
+
+<p class=MsoNormal>            const container =
+document.getElementById('canvas-container');</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Sahne</p>
+
+<p class=MsoNormal>            scene = new THREE.Scene();</p>
+
+<p class=MsoNormal>            scene.background = new THREE.Color(0xf0f0f0);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Kamera</p>
+
+<p class=MsoNormal>            camera = new THREE.PerspectiveCamera(60,
+container.clientWidth / container.clientHeight, 0.1, 1000);</p>
+
+<p class=MsoNormal>            camera.position.set(3, 2, 4);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Renderer</p>
+
+<p class=MsoNormal>            renderer = new THREE.WebGLRenderer({ antialias:
+true });</p>
+
+<p class=MsoNormal>            renderer.setSize(container.clientWidth,
+container.clientHeight);</p>
+
+<p class=MsoNormal>            renderer.setPixelRatio(Math.min(2,
+window.devicePixelRatio));</p>
+
+<p class=MsoNormal>            container.appendChild(renderer.domElement);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Işıklar</p>
+
+<p class=MsoNormal>            const ambientLight = new
+THREE.AmbientLight(0xffffff, 0.6);</p>
+
+<p class=MsoNormal>            scene.add(ambientLight);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            const directionalLight = new
+THREE.DirectionalLight(0xffffff, 0.8);</p>
+
+<p class=MsoNormal>            directionalLight.position.set(5, 10, 5);</p>
+
+<p class=MsoNormal>            scene.add(directionalLight);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Controls</p>
+
+<p class=MsoNormal>            controls = new THREE.OrbitControls(camera,
+renderer.domElement);</p>
+
+<p class=MsoNormal>            controls.enableDamping = true;</p>
+
+<p class=MsoNormal>            controls.dampingFactor = 0.05;</p>
+
+<p class=MsoNormal>            controls.minDistance = 2;</p>
+
+<p class=MsoNormal>            controls.maxDistance = 10;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Raycaster</p>
+
+<p class=MsoNormal>            raycaster = new THREE.Raycaster();</p>
+
+<p class=MsoNormal>            mouse = new THREE.Vector2();</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Event listeners</p>
+
+<p class=MsoNormal>           
+renderer.domElement.addEventListener('mousemove', onMouseMove);</p>
+
+<p class=MsoNormal>            renderer.domElement.addEventListener('click',
+onClick);</p>
+
+<p class=MsoNormal>           
+renderer.domElement.addEventListener('touchstart', onTouchStart);</p>
+
+<p class=MsoNormal>            window.addEventListener('resize',
+onWindowResize);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Model oluştur</p>
+
+<p class=MsoNormal>            buildLimb();</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Animasyon döngüsü</p>
+
+<p class=MsoNormal>            animate();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== MODEL OLUŞTURMA =====</p>
+
+<p class=MsoNormal>        function buildLimb() {</p>
+
+<p class=MsoNormal>            // Pelvis referans</p>
+
+<p class=MsoNormal>            const pelvisGeo = new THREE.BoxGeometry(1.5,
+0.4, 0.8);</p>
+
+<p class=MsoNormal>            const pelvisMat = new THREE.MeshPhongMaterial({
+color: 0xe0e0e0, transparent: true, opacity: 0.3 });</p>
+
+<p class=MsoNormal>            const pelvis = new THREE.Mesh(pelvisGeo,
+pelvisMat);</p>
+
+<p class=MsoNormal>            pelvis.position.set(-0.4, 1.8, 0);</p>
+
+<p class=MsoNormal>            scene.add(pelvis);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Femur (kemik - tıklanamaz)</p>
+
+<p class=MsoNormal>            const femurGeo = new
+THREE.CylinderGeometry(0.08, 0.08, 1.5, 16);</p>
+
+<p class=MsoNormal>            const boneMat = new THREE.MeshPhongMaterial({
+color: 0xd0d0d0, transparent: true, opacity: 0.4 });</p>
+
+<p class=MsoNormal>            const femur = new THREE.Mesh(femurGeo, boneMat);</p>
+
+<p class=MsoNormal>            femur.position.set(-0.4, 1.0, -0.3);</p>
+
+<p class=MsoNormal>            scene.add(femur);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Tibia-Fibula</p>
+
+<p class=MsoNormal>            const tibiaGeo = new
+THREE.CylinderGeometry(0.06, 0.05, 1.0, 16);</p>
+
+<p class=MsoNormal>            const tibia = new THREE.Mesh(tibiaGeo, boneMat);</p>
+
+<p class=MsoNormal>            tibia.position.set(-0.4, 0.2, -0.3);</p>
+
+<p class=MsoNormal>            scene.add(tibia);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Kaslar</p>
+
+<p class=MsoNormal>            KASLAR.forEach(kasData =&gt; {</p>
+
+<p class=MsoNormal>                const mesh = kasData.meshFactory(THREE);</p>
+
+<p class=MsoNormal>                mesh.userData = { kasId: kasData.id };</p>
+
+<p class=MsoNormal>                scene.add(mesh);</p>
+
+<p class=MsoNormal>                muscleMeshes.push(mesh);</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== ETİKET SİSTEMİ =====</p>
+
+<p class=MsoNormal>        function createLabels() {</p>
+
+<p class=MsoNormal>            labels.forEach(label =&gt; scene.remove(label));</p>
+
+<p class=MsoNormal>            labels = [];</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (!gameState.showLabels) return;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            KASLAR.forEach(kasData =&gt; {</p>
+
+<p class=MsoNormal>                const canvas =
+document.createElement('canvas');</p>
+
+<p class=MsoNormal>                const context = canvas.getContext('2d');</p>
+
+<p class=MsoNormal>                canvas.width = 256;</p>
+
+<p class=MsoNormal>                canvas.height = 64;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                context.fillStyle = 'rgba(255, 255, 255,
+0.9)';</p>
+
+<p class=MsoNormal>                context.fillRect(0, 0, canvas.width,
+canvas.height);</p>
+
+<p class=MsoNormal>                context.fillStyle = '#333';</p>
+
+<p class=MsoNormal>                context.font = 'bold 16px Arial';</p>
+
+<p class=MsoNormal>                context.textAlign = 'center';</p>
+
+<p class=MsoNormal>               
+context.fillText(kasData.nameTR.split('(')[0], canvas.width / 2, 30);</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                const texture = new
+THREE.CanvasTexture(canvas);</p>
+
+<p class=MsoNormal>                const spriteMat = new THREE.SpriteMaterial({
+map: texture });</p>
+
+<p class=MsoNormal>                const sprite = new THREE.Sprite(spriteMat);</p>
+
+<p class=MsoNormal>                sprite.position.set(...kasData.hotspot);</p>
+
+<p class=MsoNormal>                sprite.scale.set(1, 0.25, 1);</p>
+
+<p class=MsoNormal>                sprite.userData.isLabel = true;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                scene.add(sprite);</p>
+
+<p class=MsoNormal>                labels.push(sprite);</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== MOUSE/TOUCH İŞLEYİCİLERİ =====</p>
+
+<p class=MsoNormal>        function onMouseMove(event) {</p>
+
+<p class=MsoNormal>            const rect =
+renderer.domElement.getBoundingClientRect();</p>
+
+<p class=MsoNormal>            mouse.x = ((event.clientX - rect.left) /
+rect.width) * 2 - 1;</p>
+
+<p class=MsoNormal>            mouse.y = -((event.clientY - rect.top) /
+rect.height) * 2 + 1;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            updateHover();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function onClick(event) {</p>
+
+<p class=MsoNormal>            const rect =
+renderer.domElement.getBoundingClientRect();</p>
+
+<p class=MsoNormal>            mouse.x = ((event.clientX - rect.left) /
+rect.width) * 2 - 1;</p>
+
+<p class=MsoNormal>            mouse.y = -((event.clientY - rect.top) /
+rect.height) * 2 + 1;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            handlePick();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function onTouchStart(event) {</p>
+
+<p class=MsoNormal>            if (event.touches.length === 1) {</p>
+
+<p class=MsoNormal>                const rect =
+renderer.domElement.getBoundingClientRect();</p>
+
+<p class=MsoNormal>                mouse.x = ((event.touches[0].clientX -
+rect.left) / rect.width) * 2 - 1;</p>
+
+<p class=MsoNormal>                mouse.y = -((event.touches[0].clientY -
+rect.top) / rect.height) * 2 + 1;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                handlePick();</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function updateHover() {</p>
+
+<p class=MsoNormal>            raycaster.setFromCamera(mouse, camera);</p>
+
+<p class=MsoNormal>            const intersects =
+raycaster.intersectObjects(muscleMeshes);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Eski hover'ı temizle</p>
+
+<p class=MsoNormal>            if (hoveredMesh) {</p>
+
+<p class=MsoNormal>               
+hoveredMesh.material.emissive.setHex(0x000000);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (intersects.length &gt; 0 &amp;&amp;
+gameState.mode === 'study') {</p>
+
+<p class=MsoNormal>                hoveredMesh = intersects[0].object;</p>
+
+<p class=MsoNormal>               
+hoveredMesh.material.emissive.setHex(0x444444);</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                const kasId = hoveredMesh.userData.kasId;</p>
+
+<p class=MsoNormal>                const kasData = KASLAR.find(k =&gt; k.id ===
+kasId);</p>
+
+<p class=MsoNormal>                if (kasData) {</p>
+
+<p class=MsoNormal>                    showMuscleInfo(kasData);</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                hoveredMesh = null;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function handlePick() {</p>
+
+<p class=MsoNormal>            raycaster.setFromCamera(mouse, camera);</p>
+
+<p class=MsoNormal>            const intersects =
+raycaster.intersectObjects(muscleMeshes);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (intersects.length &gt; 0) {</p>
+
+<p class=MsoNormal>                const kasId =
+intersects[0].object.userData.kasId;</p>
+
+<p class=MsoNormal>                const kasData = KASLAR.find(k =&gt; k.id ===
+kasId);</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                if (gameState.mode === 'study') {</p>
+
+<p class=MsoNormal>                    showMuscleInfo(kasData);</p>
+
+<p class=MsoNormal>                } else if (gameState.mode === 'identify' ||
+gameState.mode === 'function') {</p>
+
+<p class=MsoNormal>                    checkAnswer(kasId);</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== UI GÜNCELLEMELERI =====</p>
+
+<p class=MsoNormal>        function showMuscleInfo(kasData) {</p>
+
+<p class=MsoNormal>            const content =
+document.getElementById('muscle-content');</p>
+
+<p class=MsoNormal>            content.innerHTML = `</p>
+
+<p class=MsoNormal>                &lt;h4&gt;${kasData.nameTR}&lt;/h4&gt;</p>
+
+<p class=MsoNormal>               
+&lt;p&gt;&lt;em&gt;${kasData.nameLAT}&lt;/em&gt;&lt;/p&gt;</p>
+
+<p class=MsoNormal>               
+&lt;p&gt;&lt;strong&gt;Fonksiyon:&lt;/strong&gt; ${kasData.function}&lt;/p&gt;</p>
+
+<p class=MsoNormal>                &lt;p&gt;&lt;strong&gt;Grup:&lt;/strong&gt;
+${kasData.group}&lt;/p&gt;</p>
+
+<p class=MsoNormal>            `;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function uiUpdate() {</p>
+
+<p class=MsoNormal>            document.getElementById('timer').textContent =
+gameState.time;</p>
+
+<p class=MsoNormal>            document.getElementById('score').textContent =
+gameState.score;</p>
+
+<p class=MsoNormal>            document.getElementById('streak').textContent =
+gameState.streak;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== MOD YÖNETİMİ =====</p>
+
+<p class=MsoNormal>        function startStudy() {</p>
+
+<p class=MsoNormal>            gameState.mode = 'study';</p>
+
+<p class=MsoNormal>            gameState.time = 0;</p>
+
+<p class=MsoNormal>           
+document.getElementById('task-display').style.display = 'none';</p>
+
+<p class=MsoNormal>           
+document.getElementById('side-panel').classList.remove('hidden');</p>
+
+<p class=MsoNormal>            updateMuscleList();</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (gameState.timerInterval) {</p>
+
+<p class=MsoNormal>                clearInterval(gameState.timerInterval);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function startIdentify() {</p>
+
+<p class=MsoNormal>            gameState.mode = 'identify';</p>
+
+<p class=MsoNormal>            gameState.score = 0;</p>
+
+<p class=MsoNormal>            gameState.streak = 0;</p>
+
+<p class=MsoNormal>            gameState.time = 60;</p>
+
+<p class=MsoNormal>            gameState.tasksCompleted = 0;</p>
+
+<p class=MsoNormal>            gameState.correctAnswers = 0;</p>
+
+<p class=MsoNormal>           
+document.getElementById('side-panel').classList.add('hidden');</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            nextTask();</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (gameState.timerInterval) {</p>
+
+<p class=MsoNormal>                clearInterval(gameState.timerInterval);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            gameState.timerInterval = setInterval(() =&gt; {</p>
+
+<p class=MsoNormal>                gameState.time--;</p>
+
+<p class=MsoNormal>                uiUpdate();</p>
+
+<p class=MsoNormal>                if (gameState.time &lt;= 0) {</p>
+
+<p class=MsoNormal>                    endRound();</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }, 1000);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function startFunctionMatch() {</p>
+
+<p class=MsoNormal>            gameState.mode = 'function';</p>
+
+<p class=MsoNormal>            gameState.score = 0;</p>
+
+<p class=MsoNormal>            gameState.streak = 0;</p>
+
+<p class=MsoNormal>            gameState.time = 60;</p>
+
+<p class=MsoNormal>            gameState.tasksCompleted = 0;</p>
+
+<p class=MsoNormal>            gameState.correctAnswers = 0;</p>
+
+<p class=MsoNormal>           
+document.getElementById('side-panel').classList.add('hidden');</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            nextTask();</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (gameState.timerInterval) {</p>
+
+<p class=MsoNormal>                clearInterval(gameState.timerInterval);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            gameState.timerInterval = setInterval(() =&gt; {</p>
+
+<p class=MsoNormal>                gameState.time--;</p>
+
+<p class=MsoNormal>                uiUpdate();</p>
+
+<p class=MsoNormal>                if (gameState.time &lt;= 0) {</p>
+
+<p class=MsoNormal>                    endRound();</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }, 1000);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function nextTask() {</p>
+
+<p class=MsoNormal>            if (gameState.tasksCompleted &gt;=
+gameState.totalTasks) {</p>
+
+<p class=MsoNormal>                endRound();</p>
+
+<p class=MsoNormal>                return;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            const randomKas =
+KASLAR[Math.floor(Math.random() * KASLAR.length)];</p>
+
+<p class=MsoNormal>            gameState.currentTask = randomKas.id;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            const taskDisplay =
+document.getElementById('task-display');</p>
+
+<p class=MsoNormal>            if (gameState.mode === 'identify') {</p>
+
+<p class=MsoNormal>                taskDisplay.textContent = `Görev:
+${randomKas.nameTR} kasını bulun!`;</p>
+
+<p class=MsoNormal>            } else if (gameState.mode === 'function') {</p>
+
+<p class=MsoNormal>                taskDisplay.textContent = `Hangi kas bu
+işlevi yapar: ${randomKas.function.split(';')[0]}?`;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            taskDisplay.style.display = 'block';</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function checkAnswer(kasId) {</p>
+
+<p class=MsoNormal>            const correct = kasId === gameState.currentTask;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (correct) {</p>
+
+<p class=MsoNormal>                gameState.correctAnswers++;</p>
+
+<p class=MsoNormal>                gameState.score += 100 * (1 +
+gameState.streak * 0.1);</p>
+
+<p class=MsoNormal>                gameState.streak++;</p>
+
+<p class=MsoNormal>                gameState.time += 3;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                giveFeedback(true);</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                if (gameState.streak % 3 === 0) {</p>
+
+<p class=MsoNormal>                    createConfetti();</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                setTimeout(() =&gt; {</p>
+
+<p class=MsoNormal>                    gameState.tasksCompleted++;</p>
+
+<p class=MsoNormal>                    nextTask();</p>
+
+<p class=MsoNormal>                }, 800);</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                gameState.streak = 0;</p>
+
+<p class=MsoNormal>                gameState.time = Math.max(0, gameState.time
+- 2);</p>
+
+<p class=MsoNormal>                giveFeedback(false);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            uiUpdate();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function giveFeedback(correct) {</p>
+
+<p class=MsoNormal>            const feedback = document.createElement('div');</p>
+
+<p class=MsoNormal>            feedback.className = 'feedback';</p>
+
+<p class=MsoNormal>            feedback.textContent = correct ? '&#10003;
+Doğru!' : '<span style='font-family:"Segoe UI Symbol",sans-serif'>&#10007;</span>
+Yanlış!';</p>
+
+<p class=MsoNormal>            feedback.style.color = correct ? '#51cf66' :
+'#ff6b6b';</p>
+
+<p class=MsoNormal>            document.body.appendChild(feedback);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            setTimeout(() =&gt; feedback.remove(), 600);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Kas animasyonu</p>
+
+<p class=MsoNormal>            const mesh = muscleMeshes.find(m =&gt;
+m.userData.kasId === gameState.currentTask);</p>
+
+<p class=MsoNormal>            if (mesh) {</p>
+
+<p class=MsoNormal>                const originalColor =
+mesh.material.color.getHex();</p>
+
+<p class=MsoNormal>                mesh.material.color.setHex(correct ?
+0x51cf66 : 0xff6b6b);</p>
+
+<p class=MsoNormal>                setTimeout(() =&gt;
+mesh.material.color.setHex(originalColor), 400);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function createConfetti() {</p>
+
+<p class=MsoNormal>            for (let i = 0; i &lt; 20; i++) {</p>
+
+<p class=MsoNormal>                const confetti =
+document.createElement('div');</p>
+
+<p class=MsoNormal>                confetti.className = 'confetti';</p>
+
+<p class=MsoNormal>                confetti.style.left = Math.random() * 100 +
+'%';</p>
+
+<p class=MsoNormal>                confetti.style.background = ['#ff6b6b',
+'#51cf66', '#339af0', '#ffd43b'][Math.floor(Math.random() * 4)];</p>
+
+<p class=MsoNormal>                document.body.appendChild(confetti);</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                setTimeout(() =&gt; confetti.remove(),
+1000);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function endRound() {</p>
+
+<p class=MsoNormal>            if (gameState.timerInterval) {</p>
+
+<p class=MsoNormal>                clearInterval(gameState.timerInterval);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            const accuracy = gameState.tasksCompleted &gt; 0
+? </p>
+
+<p class=MsoNormal>                Math.round((gameState.correctAnswers /
+gameState.tasksCompleted) * 100) : 0;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>           
+document.getElementById('result-stats').innerHTML = `</p>
+
+<p class=MsoNormal>                &lt;p&gt;&lt;strong&gt;Skor:&lt;/strong&gt;
+${Math.round(gameState.score)}&lt;/p&gt;</p>
+
+<p class=MsoNormal>                &lt;p&gt;&lt;strong&gt;Doğru:&lt;/strong&gt;
+${gameState.correctAnswers}/${gameState.tasksCompleted}&lt;/p&gt;</p>
+
+<p class=MsoNormal>               
+&lt;p&gt;&lt;strong&gt;Doğruluk:&lt;/strong&gt; %${accuracy}&lt;/p&gt;</p>
+
+<p class=MsoNormal>                &lt;p&gt;&lt;strong&gt;En Yüksek
+Seri:&lt;/strong&gt; ${gameState.streak}&lt;/p&gt;</p>
+
+<p class=MsoNormal>            `;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            let badge = '<span style='font-family:"Segoe UI Emoji",sans-serif'>&#127942;</span>';</p>
+
+<p class=MsoNormal>            if (accuracy &gt;= 90) badge = '<span
+style='font-family:"Segoe UI Emoji",sans-serif'>&#129351;</span>';</p>
+
+<p class=MsoNormal>            else if (accuracy &gt;= 75) badge = '<span
+style='font-family:"Segoe UI Emoji",sans-serif'>&#129352;</span>';</p>
+
+<p class=MsoNormal>            else if (accuracy &gt;= 60) badge = '<span
+style='font-family:"Segoe UI Emoji",sans-serif'>&#129353;</span>';</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>           
+document.getElementById('badge-icon').textContent = badge;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            const shareText = `Atlas Fizyo Lab'da
+${gameState.correctAnswers}/${gameState.tasksCompleted} doğru,
+${gameState.streak}'li seri ile ${Math.round(gameState.score)} puan yaptım!
+#Fizyoterapi #AltEkstremite #KasAvı`;</p>
+
+<p class=MsoNormal>           
+document.getElementById('share-text').textContent = shareText;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>           
+document.getElementById('result-modal').style.display = 'flex';</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== KAS LİSTESİ =====</p>
+
+<p class=MsoNormal>        function updateMuscleList() {</p>
+
+<p class=MsoNormal>            const listEl =
+document.getElementById('muscle-list');</p>
+
+<p class=MsoNormal>            const searchTerm =
+document.getElementById('search-box').value.toLowerCase();</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            listEl.innerHTML = '';</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            KASLAR.filter(kas =&gt; </p>
+
+<p class=MsoNormal>               
+kas.nameTR.toLowerCase().includes(searchTerm) || </p>
+
+<p class=MsoNormal>               
+kas.nameLAT.toLowerCase().includes(searchTerm)</p>
+
+<p class=MsoNormal>            ).forEach(kas =&gt; {</p>
+
+<p class=MsoNormal>                const item = document.createElement('div');</p>
+
+<p class=MsoNormal>                item.className = 'muscle-item';</p>
+
+<p class=MsoNormal>                item.innerHTML =
+`&lt;strong&gt;${kas.nameTR}&lt;/strong&gt;&lt;br&gt;&lt;small&gt;${kas.nameLAT}&lt;/small&gt;`;</p>
+
+<p class=MsoNormal>                item.onclick = () =&gt; showMuscleInfo(kas);</p>
+
+<p class=MsoNormal>                listEl.appendChild(item);</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== WINDOW RESIZE =====</p>
+
+<p class=MsoNormal>        function onWindowResize() {</p>
+
+<p class=MsoNormal>            const container =
+document.getElementById('canvas-container');</p>
+
+<p class=MsoNormal>            camera.aspect = container.clientWidth /
+container.clientHeight;</p>
+
+<p class=MsoNormal>            camera.updateProjectionMatrix();</p>
+
+<p class=MsoNormal>            renderer.setSize(container.clientWidth,
+container.clientHeight);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== ANİMASYON DÖNGÜSÜ =====</p>
+
+<p class=MsoNormal>        function animate() {</p>
+
+<p class=MsoNormal>            requestAnimationFrame(animate);</p>
+
+<p class=MsoNormal>            controls.update();</p>
+
+<p class=MsoNormal>            renderer.render(scene, camera);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== EVENT LİSTENERS =====</p>
+
+<p class=MsoNormal>        document.querySelectorAll('.mode-btn').forEach(btn
+=&gt; {</p>
+
+<p class=MsoNormal>            btn.addEventListener('click', () =&gt; {</p>
+
+<p class=MsoNormal>               
+document.querySelectorAll('.mode-btn').forEach(b =&gt;
+b.classList.remove('active'));</p>
+
+<p class=MsoNormal>                btn.classList.add('active');</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                const mode = btn.dataset.mode;</p>
+
+<p class=MsoNormal>                if (mode === 'study') startStudy();</p>
+
+<p class=MsoNormal>                else if (mode === 'identify')
+startIdentify();</p>
+
+<p class=MsoNormal>                else if (mode === 'function')
+startFunctionMatch();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>       
+document.getElementById('reset-camera').addEventListener('click', () =&gt; {</p>
+
+<p class=MsoNormal>            camera.position.set(3, 2, 4);</p>
+
+<p class=MsoNormal>            controls.target.set(0, 1, 0);</p>
+
+<p class=MsoNormal>            controls.update();</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>       
+document.getElementById('toggle-labels').addEventListener('click', () =&gt; {</p>
+
+<p class=MsoNormal>            gameState.showLabels = !gameState.showLabels;</p>
+
+<p class=MsoNormal>            createLabels();</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>       
+document.getElementById('colorblind-mode').addEventListener('click', () =&gt; {</p>
+
+<p class=MsoNormal>            gameState.colorblindMode =
+!gameState.colorblindMode;</p>
+
+<p class=MsoNormal>            muscleMeshes.forEach((mesh, i) =&gt; {</p>
+
+<p class=MsoNormal>                if (gameState.colorblindMode) {</p>
+
+<p class=MsoNormal>                    const hue = (i / KASLAR.length) * 0.8;</p>
+
+<p class=MsoNormal>                    mesh.material.color.setHSL(hue, 0.7,
+0.5);</p>
+
+<p class=MsoNormal>                } else {</p>
+
+<p class=MsoNormal>                   
+mesh.material.color.setHex(KASLAR[i].color);</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>       
+document.getElementById('toggle-hdri').addEventListener('click', () =&gt; {</p>
+
+<p class=MsoNormal>            gameState.hdriEnabled = !gameState.hdriEnabled;</p>
+
+<p class=MsoNormal>            scene.background = gameState.hdriEnabled ? </p>
+
+<p class=MsoNormal>                new THREE.Color(0xf0f0f0) : new
+THREE.Color(0x333333);</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>       
+document.getElementById('search-box').addEventListener('input',
+updateMuscleList);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>       
+document.getElementById('play-again').addEventListener('click', () =&gt; {</p>
+
+<p class=MsoNormal>           
+document.getElementById('result-modal').style.display = 'none';</p>
+
+<p class=MsoNormal>            if (gameState.mode === 'identify')
+startIdentify();</p>
+
+<p class=MsoNormal>            else if (gameState.mode === 'function')
+startFunctionMatch();</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>       
+document.getElementById('back-to-study').addEventListener('click', () =&gt; {</p>
+
+<p class=MsoNormal>           
+document.getElementById('result-modal').style.display = 'none';</p>
+
+<p class=MsoNormal>           
+document.querySelector('[data-mode=&quot;study&quot;]').click();</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>       
+document.getElementById('copy-share').addEventListener('click', () =&gt; {</p>
+
+<p class=MsoNormal>            const text =
+document.getElementById('share-text').textContent;</p>
+
+<p class=MsoNormal>            navigator.clipboard.writeText(text).then(()
+=&gt; {</p>
+
+<p class=MsoNormal>                alert('Paylaşım metni panoya kopyalandı!');</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        document.addEventListener('keydown', (e) =&gt; {</p>
+
+<p class=MsoNormal>            if (e.key === 'r' || e.key === 'R') {</p>
+
+<p class=MsoNormal>               
+document.getElementById('reset-camera').click();</p>
+
+<p class=MsoNormal>            } else if (e.key === 'Tab' &amp;&amp;
+(gameState.mode === 'identify' || gameState.mode === 'function')) {</p>
+
+<p class=MsoNormal>                e.preventDefault();</p>
+
+<p class=MsoNormal>                nextTask();</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // ===== BAŞLATMA =====</p>
+
+<p class=MsoNormal>        try {</p>
+
+<p class=MsoNormal>            initScene();</p>
+
+<p class=MsoNormal>            startStudy();</p>
+
+<p class=MsoNormal>            document.getElementById('loading').style.display
+= 'none';</p>
+
+<p class=MsoNormal>        } catch (error) {</p>
+
+<p class=MsoNormal>            console.error('İnit hatası:', error);</p>
+
+<p class=MsoNormal>            document.getElementById('loading').innerHTML =
+'&lt;p&gt;Hata: 3D sahne yüklenemedi. Lütfen tarayıcınızı
+güncelleyin.&lt;/p&gt;';</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>    &lt;/script&gt;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
